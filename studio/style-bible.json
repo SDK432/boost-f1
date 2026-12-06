@@ -5,6 +5,7 @@
     "wordmarkSpec": "Custom bold italic uppercase typography: 'BOOST' in crisp white, 'F1' in racing red (#E10600). NEVER use the official Formula 1 winged trademark logo."
   },
   "globalLegalRules": [
+    "STRICT ZERO-CREDIT VIDEO RULE: NEVER use Google Flow video credits under any circumstance (never call flow_generate with type='video' or max_credits > 0). Only 0-credit images and 100% local Stickman Reels via studio/make-stickman-reel.py are allowed.",
     "ZERO third-party logos, team emblems, sponsor stickers, tire sidewall brands, or official F1® trademarks anywhere on cars, suits, helmets, or trackside barriers.",
     "ZERO recognizable real driver faces or exposed skin/eyes. Drivers must always wear a full-face aerodynamic helmet with a completely opaque dark tinted or mirrored reflective visor.",
     "Web cover (16:9) MUST have ZERO baked-in text, titles, pills, watermarks, or numbers (Google Discover requirement + clean multi-aspect cropping).",

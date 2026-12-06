@@ -2,6 +2,9 @@
 
 Guía maestra que debe seguir cualquier agente o automatización programada al publicar un nuevo artículo en **Boost F1** (`boostf1.com`).
 
+> **REGLA INQUEBRANTABLE — 0 CRÉDITOS DE VIDEO EN FLOW:**
+> **NUNCA** uses créditos de video de Google Flow bajo ningún sentido. Está **estrictamente prohibido** llamar a `flow_generate` con `type: "video"`, `flow_extend`, `flow_continue` o pasar `max_credits > 0`. En Flow solo se permite `type: "image"` con `max_credits: 0` (0 créditos). Todos los Reels `9:16` deben renderizarse **100% local y gratis** con `studio/make-stickman-reel.py`.
+
 ## 1. Investigación y selección de tema (sin duplicados)
 1. Revisa los últimos 20 archivos de `content/articles/` para no repetir noticias ya publicadas.
 2. Busca con `search_web` la noticia de Fórmula 1 más relevante de las últimas 24 horas (GP actual, resultados, mejoras técnicas, mercado de pilotos, decisiones de la FIA o declaraciones clave).
