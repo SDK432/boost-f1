@@ -1,0 +1,105 @@
+{
+  "brand": {
+    "name": "BOOST F1",
+    "accentRed": "#E10600",
+    "wordmarkSpec": "Custom bold italic uppercase typography: 'BOOST' in crisp white, 'F1' in racing red (#E10600). NEVER use the official Formula 1 winged trademark logo."
+  },
+  "globalLegalRules": [
+    "ZERO third-party logos, team emblems, sponsor stickers, tire sidewall brands, or official F1® trademarks anywhere on cars, suits, helmets, or trackside barriers.",
+    "ZERO recognizable real driver faces or exposed skin/eyes. Drivers must always wear a full-face aerodynamic helmet with a completely opaque dark tinted or mirrored reflective visor.",
+    "Web cover (16:9) MUST have ZERO baked-in text, titles, pills, watermarks, or numbers (Google Discover requirement + clean multi-aspect cropping).",
+    "Facebook poster (3:4) MUST use layered Behance/Pinterest editorial depth (subject overlapping giant condensed display typography), crisp Spanish spelling, minimal telemetry data accents, and only the 'BOOST F1' footer signature."
+  ],
+  "teams": {
+    "mclaren": {
+      "palette": "Vivid glossy papaya orange (#FF6B00) and raw exposed matte black carbon fiber",
+      "accent": "#FF6B00",
+      "helmet": "Glossy papaya orange and exposed woven carbon helmet with iridescent dark mirrored visor"
+    },
+    "ferrari": {
+      "palette": "Deep glossy Scuderia crimson red (#DC0000) with sharp black carbon fiber and subtle racing yellow (#FFD700) pinstripe accents",
+      "accent": "#DC0000",
+      "helmet": "Glossy crimson red and gold-trimmed carbon helmet with dark mirrored visor"
+    },
+    "mercedes": {
+      "palette": "Brushed liquid silver and stealth matte obsidian black with glowing electric petronas-inspired turquoise (#00D2BE) pinstripe accents",
+      "accent": "#00D2BE",
+      "helmet": "Matte black and brushed silver aerodynamic helmet with cyan-tinted dark visor"
+    },
+    "red_bull": {
+      "palette": "Deep matte midnight navy blue (#0600EF / #0B1437) with fiery crimson red and electric racing yellow (#FCD700) angular highlights",
+      "accent": "#FCD700",
+      "helmet": "Midnight navy blue and gold-red angular carbon helmet with dark reflective visor"
+    },
+    "aston_martin": {
+      "palette": "Deep metallic British racing emerald green (#00594F) with neon lime-yellow (#CEDC00) aerodynamic edge highlights",
+      "accent": "#00A88F",
+      "helmet": "Emerald green metallic and lime-accented carbon helmet with dark tinted visor"
+    },
+    "alpine": {
+      "palette": "Electric metallic cobalt blue (#0090FF) and exposed black carbon with bold neon pink (#FF87BC) accents",
+      "accent": "#FF87BC",
+      "helmet": "Cobalt blue and neon pink aerodynamic helmet with opaque dark mirrored visor"
+    },
+    "williams": {
+      "palette": "Royal sapphire racing blue (#005AFF) with deep navy carbon and sharp ice-cyan highlights",
+      "accent": "#00A0DE",
+      "helmet": "Sapphire blue and white-striped carbon helmet with opaque dark visor"
+    },
+    "audi": {
+      "palette": "Brushed titanium silver, stealth matte carbon black, and searing lava-red (#E10600) geometric accents",
+      "accent": "#E10600",
+      "helmet": "Matte titanium and lava-red carbon helmet with dark mirrored visor"
+    },
+    "haas": {
+      "palette": "Matte stealth black carbon, stark glacier white, and sharp racing red (#E10600) stripes",
+      "accent": "#E10600",
+      "helmet": "Stealth black and glacier white helmet with red accent stripe and opaque visor"
+    },
+    "racing_bulls": {
+      "palette": "Glossy glacier white and vibrant cobalt blue with metallic chrome and red-bull-inspired crimson trim",
+      "accent": "#3B82F6",
+      "helmet": "Glacier white and cobalt blue carbon helmet with dark reflective visor"
+    },
+    "cadillac": {
+      "palette": "Stealth metallic gunmetal silver, obsidian black carbon, and bold gold-and-red racing accents",
+      "accent": "#D4AF37",
+      "helmet": "Gunmetal carbon and gold aerodynamic helmet with opaque dark mirrored visor"
+    }
+  },
+  "categoryArtStyles": {
+    "noticias": {
+      "web16x9": "High-speed low-angle editorial rolling tracking shot on track with intense motion blur, titanium floor sparks, aerodynamic vortex vapor, dramatic rim lighting, 35mm motorsport photography with fine film grain.",
+      "facebook3x4": "Layered Behance sports news poster: dramatic helmeted driver (three-quarter view, opaque reflective visor) in upper-mid layer, massive bold condensed uppercase Spanish headline sandwiched behind/overlapped by subjects, speeding unbranded car bursting across the lower third with sparks, subtle white circuit outline and crisp telemetry metadata."
+    },
+    "analisis": {
+      "web16x9": "Dramatic technical studio or pit-lane macro/top-down editorial composition: overhead or low-front aerodynamic symmetry shot of unbranded carbon-fiber car, glowing subtle airflow streamlines or wind-tunnel light blades, moody slate lighting, sharp carbon weave detail.",
+      "facebook3x4": "Editorial magazine blueprint poster: crisp dramatic top-down or symmetrical front view of the unbranded car breaking over giant vertical/stacked typography, sleek thin technical callout lines, wind-tunnel light accents, minimal telemetry figures (e.g. '-0.3s', 'AERO 2027')."
+    },
+    "resultados": {
+      "web16x9": "Triumphant night or golden-hour finish-line / parc-ferme atmosphere: unbranded race car blasting past checkered light reflections, dramatic floodlights, golden sparks and fireworks bokeh in the twilight sky.",
+      "facebook3x4": "Brutalist sports victory poster: colossal background number/stat ('P1', 'POLE', '1:22.091', 'CAMPEÓN') in high-contrast distressed display type, aggressive unbranded car or helmeted driver silhouette raising a fist from behind/three-quarter view overlapping the giant numerals."
+    },
+    "opinion": {
+      "web16x9": "High-contrast cinematic editorial drama: moody twilight pit-wall silhouette, rain-soaked glowing asphalt reflections, intense chiaroscuro lighting, or two rival colored unbranded cars wheel-to-wheel under dramatic storm clouds.",
+      "facebook3x4": "High-contrast duotone magazine cover poster: heavy dramatic shadows, crimson/gold or team-color spotlight cutting through dark smoke, bold stacked statement typography with fine halftone/film grain texture and stark editorial minimalism."
+    }
+  },
+  "circuits": {
+    "las_vegas": "Nocturnal Las Vegas Strip street circuit at night, blurred towering golden and neon magenta hotel lights behind catch-fencing, glossy dark asphalt reflections, cool desert night air",
+    "abu_dabi": "Yas Marina Circuit at dramatic twilight-to-night transition, glowing futuristic curved LED lattice hotel canopy in electric blue and violet, illuminated marina yachts, deep indigo desert sky",
+    "catar": "Lusail International Circuit at night under towering white stadium floodlights, desert haze catching blinding light beams, fast sweeping kerbs and blazing sparks",
+    "interlagos": "Autodromo Jose Carlos Pace in Sao Paulo under dramatic storm clouds or rain spray, steep elevation changes, vivid green-yellow-white kerbs, towering rooster tails of water",
+    "mexico": "Autodromo Hermanos Rodriguez at golden sunset, dramatic stadium section light haze, warm amber atmosphere, high-altitude crisp shadows",
+    "austin": "Circuit of the Americas at fiery Texas sunset, sweeping uphill Turn 1 crest, dramatic red-white-blue kerbs, golden dust and backlighting",
+    "singapur": "Marina Bay Street Circuit at humid night, dazzling cyan and gold waterfront skyscrapers, Ferris wheel bokeh in the distance, blinding streetlamps and fierce floor sparks",
+    "monza": "Autodromo Nazionale di Monza in late summer golden afternoon light, towering dark green park trees blurring past at 350 km/h, historic Italian speed atmosphere",
+    "monaco": "Circuit de Monaco harbourfront at crisp sunlit afternoon or tunnel exit, azure Mediterranean water, luxury yachts in soft bokeh, ultra-tight Armco barriers",
+    "silverstone": "Silverstone high-speed sweepers under dramatic brooding British silver-grey clouds with shafts of sunlight breaking onto glossy tarmac",
+    "spa": "Circuit de Spa-Francorchamps climbing Eau Rouge through misty Ardennes pine forest, dramatic low fog and wet gleaming asphalt",
+    "suzuka": "Suzuka Circuit flowing esses at crisp overcast twilight, subtle iconic Ferris wheel silhouette in the misty background",
+    "miami": "Miami International Autodrome at vibrant sunset, neon teal and coral coastal sky reflections, palm silhouettes in motion blur",
+    "madrid": "Modern Madrid semi-urban circuit at warm Iberian twilight, sleek contemporary architectural lines and golden evening light",
+    "generic": "Modern Formula 1 circuit at dramatic golden hour or nocturnal floodlights, glossy dark tarmac, cinematic stadium lighting and dynamic motion blur"
+  }
+}

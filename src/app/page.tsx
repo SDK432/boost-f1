@@ -1,4 +1,4 @@
-import ArticleCard from "@/components/ArticleCard";
+import ArticleGrid from "@/components/ArticleGrid";
 import CountdownCard from "@/components/CountdownCard";
 import Hero from "@/components/Hero";
 import NewsletterCTA from "@/components/NewsletterCTA";
@@ -27,11 +27,7 @@ export default function HomePage() {
               <h2 className="text-2xl font-black text-white">En la parrilla</h2>
             </div>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {rest.map((article) => (
-              <ArticleCard key={article.slug} article={article} />
-            ))}
-          </div>
+          <ArticleGrid articles={rest} pageSize={12} />
         </section>
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">

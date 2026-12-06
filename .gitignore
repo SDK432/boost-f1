@@ -47,3 +47,6 @@ next-env.d.ts
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# social media exports (Facebook 3:4 posters, Reels 9:16, audio/video renders)
+/social-assets/

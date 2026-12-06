@@ -10,6 +10,7 @@ import {
   getAllArticles,
   getArticleBySlug,
 } from "@/lib/articles";
+import { publicSiteUrl } from "@/lib/site";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -26,13 +27,17 @@ export async function generateMetadata({
   const article = getArticleBySlug(slug);
   if (!article) return { title: "Artículo no encontrado" };
 
+  const siteBase = (process.env.NEXT_PUBLIC_SITE_URL || publicSiteUrl).replace(/\/$/, "");
   const images = article.coverImage
-    ? [{ url: article.coverImage, alt: article.title }]
+    ? [{ url: article.coverImage, width: 1280, height: 720, alt: article.title }]
     : undefined;
 
   return {
     title: article.title,
     description: article.excerpt,
+    alternates: {
+      canonical: `${siteBase}/articulo/${article.slug}`,
+    },
     openGraph: {
       title: article.title,
       description: article.excerpt,
@@ -56,6 +61,48 @@ export default async function ArticlePage({ params }: PageProps) {
   const article = getArticleBySlug(slug);
   if (!article) notFound();
 
+  const siteBase = (process.env.NEXT_PUBLIC_SITE_URL || publicSiteUrl).replace(/\/$/, "");
+  const articleUrl = `${siteBase}/articulo/${article.slug}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: article.title,
+    description: article.excerpt,
+    datePublished: `${article.date}T12:00:00Z`,
+    dateModified: `${article.date}T12:00:00Z`,
+    inLanguage: "es",
+    articleSection: categoryLabels[article.category],
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": articleUrl,
+    },
+    author: {
+      "@type": "Person",
+      name: article.author,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "Boost F1",
+      url: siteBase,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteBase}/icon.png`,
+      },
+    },
+    ...(article.coverImage
+      ? {
+          image: [
+            {
+              "@type": "ImageObject",
+              url: `${siteBase}${article.coverImage}`,
+              width: 1280,
+              height: 720,
+            },
+          ],
+        }
+      : {}),
+  };
+
   const related = getAllArticles()
     .filter((a) => a.slug !== article.slug && a.category === article.category)
     .slice(0, 2);
@@ -75,6 +122,12 @@ export default async function ArticlePage({ params }: PageProps) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 md:px-6 md:py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="grid gap-8 lg:grid-cols-[1fr_300px]">
         <article>
           <nav className="mb-4 text-xs text-zinc-500">
