@@ -42,16 +42,15 @@ Esto genera automáticamente:
 - `public/articles/<slug>/cover.webp` (`1280x720`, ~80–120 KB, óptimo para Cloudflare Workers y Google Discover).
 - `social-assets/<slug>/facebook-3x4.jpg` (`1080x1440`, listo para subir a Facebook — fuera de `public/` para no inflar el deploy web).
 
-## 5. Reel vertical `9:16` (100% automatizado, cero créditos de video)
-Para el artículo principal del día, crea `social-assets/<slug>/reel-spec.json` (usando la portada `16:9` + póster `3:4` + narración en español + tabla de datos/estadística) y ejecuta:
+## 5. Reel vertical `9:16` con ACCIÓN REAL (Stickman F1 + pista animada + SFX · 0 créditos)
+Para los bloques de Reel (11:00 AM, 3:00 PM y 7:00 PM), usa **siempre `studio/make-stickman-reel.py`** (NO solo zooms de imágenes estáticas):
+- Crea `social-assets/<slug>/stickman-reel-spec.json` combinando escenas animadas con acción constante (`lights_out`, `track_overtake`, `vsc_drama`, `duel_bars`, `counter_spotlight`) + narración ágil en español (`rate: "+12%"`).
+- Ejecuta:
 ```powershell
-python studio/make-reel.py --spec "social-assets/<slug>/reel-spec.json"
+python studio/make-stickman-reel.py --spec "social-assets/<slug>/stickman-reel-spec.json"
 ```
-(Si necesitas separar la síntesis de voz neural del render local: primero `--tts-only --audio-dir social-assets/<slug>/audio` y luego el render con `--audio-dir social-assets/<slug>/audio`).
-
-Esto genera automáticamente:
-- `social-assets/<slug>/reel-9x16.mp4` (`1080x1920`, voz neural en español `es-MX-JorgeNeural`, subtítulos cinéticos sincronizados palabra por palabra, animaciones Ken Burns, tarjeta de datos animada y cierre con pregunta para comentarios).
-- `social-assets/<slug>/facebook-copy.txt` (copy optimizado para publicar en Facebook/Reels).
+Esto genera automáticamente `social-assets/<slug>/reel-stickman-9x16.mp4` (`1080x1920`, Stickman con casco Boost F1, coches cenitales adelantándose en pista, radio de boxes, SFX de semáforo/motor/radio, voz neural y subtítulos palabra por palabra — 0 créditos).
+- Guarda el copy optimizado con el enlace directo a `https://boostf1.com/articulo/<slug>` en `social-assets/<slug>/reel-copy.txt`.
 
 ## 6. Publicación automática en Facebook (Meta Graph API + primer comentario con enlace)
 Si existe `.env.facebook` en la raíz del proyecto, publica automáticamente sin duplicados (el script valida `social-assets/fb-published.json`):
