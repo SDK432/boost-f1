@@ -53,7 +53,18 @@ Esto genera automáticamente:
 - `social-assets/<slug>/reel-9x16.mp4` (`1080x1920`, voz neural en español `es-MX-JorgeNeural`, subtítulos cinéticos sincronizados palabra por palabra, animaciones Ken Burns, tarjeta de datos animada y cierre con pregunta para comentarios).
 - `social-assets/<slug>/facebook-copy.txt` (copy optimizado para publicar en Facebook/Reels).
 
-## 6. Verificación y publicación en `main`
+## 6. Publicación automática en Facebook (Meta Graph API + primer comentario con enlace)
+Si existe `.env.facebook` en la raíz del proyecto, publica automáticamente sin duplicados (el script valida `social-assets/fb-published.json`):
+- **Publicación de Póster `3:4` + primer comentario con enlace a `boostf1.com`:**
+  ```powershell
+  python studio/fb_publish.py --photo --slug "<slug>" --image "social-assets/<slug>/facebook-3x4.jpg" --caption-file "social-assets/<slug>/facebook-copy.txt"
+  ```
+- **Publicación de Reel `9:16` + primer comentario con enlace a `boostf1.com`:**
+  ```powershell
+  python studio/fb_publish.py --reel --slug "<slug>" --video "social-assets/<slug>/reel-9x16.mp4" --caption-file "social-assets/<slug>/reel-copy.txt"
+  ```
+
+## 7. Verificación y publicación en `main`
 1. Verifica que el sitio compile sin errores:
    ```powershell
    npm.cmd run build:next
