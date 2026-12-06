@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-06",
   "readingMinutes": 5,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-blue-950 via-amber-950 to-black",
   "coverPattern": "speed",
   "coverImage": "/articles/verstappen-gana-abu-dabi-2026-piastri-investigacion-norris/cover.webp",
