@@ -7,6 +7,9 @@ const cloudflareBuild =
   process.env.NEXT_PRIVATE_STANDALONE === "true";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   images: {
     // Workers cannot run the sharp optimizer. Files in public/ are the
     // images the site already shows. Railway keeps Next's optimizer.
