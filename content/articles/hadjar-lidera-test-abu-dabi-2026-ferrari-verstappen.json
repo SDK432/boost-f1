@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-08",
   "readingMinutes": 4,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-blue-950 via-zinc-900 to-black",
   "coverPattern": "speed",
   "coverImage": "/articles/hadjar-lidera-test-abu-dabi-2026-ferrari-verstappen/cover.webp",
