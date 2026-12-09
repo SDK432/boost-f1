@@ -200,16 +200,53 @@ export const seasonCalendar: NextRace[] = [
   },
 ];
 
+/**
+ * Opening rounds of the official 2027 FIA Formula One World Championship
+ * calendar (announced by Formula 1 / FIA on 16 September 2026).
+ * Race start times use the standard local start window pending final FIA times.
+ */
+export const upcoming2027Calendar: NextRace[] = [
+  {
+    round: 1,
+    name: "Gran Premio de Baréin",
+    shortName: "Baréin",
+    circuit: "Bahrain International Circuit",
+    country: "Baréin",
+    date: "2027-03-14T15:00:00Z",
+  },
+  {
+    round: 2,
+    name: "Gran Premio de Arabia Saudita",
+    shortName: "Arabia Saudita",
+    circuit: "Jeddah Corniche Circuit",
+    country: "Arabia Saudita",
+    date: "2027-03-21T17:00:00Z",
+  },
+  {
+    round: 3,
+    name: "Gran Premio de Australia",
+    shortName: "Australia",
+    circuit: "Albert Park Grand Prix Circuit",
+    country: "Australia",
+    date: "2027-04-04T05:00:00Z",
+  },
+];
+
+const activeCountdownCalendar: NextRace[] = [
+  ...seasonCalendar,
+  ...upcoming2027Calendar,
+];
+
 export function hasRaceEnded(race: NextRace, now: Date): boolean {
   const start = Date.parse(race.date);
   if (Number.isNaN(start)) return false;
   return start + RACE_DURATION_MS <= now.getTime();
 }
 
-/** First race that has not finished. After the finale, returns that finale. */
+/** First race that has not finished. After the finale, rolls into 2027. */
 export function getNextRace(
   now: Date,
-  calendar: NextRace[] = seasonCalendar,
+  calendar: NextRace[] = activeCountdownCalendar,
 ): NextRace {
   const upcoming = calendar
     .filter((race) => !hasRaceEnded(race, now))
@@ -234,7 +271,7 @@ export function getLatestCompletedRace(
 
 export function isSeasonComplete(
   now: Date,
-  calendar: NextRace[] = seasonCalendar,
+  calendar: NextRace[] = activeCountdownCalendar,
 ): boolean {
   return calendar.length > 0 && calendar.every((race) => hasRaceEnded(race, now));
 }

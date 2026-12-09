@@ -38,52 +38,53 @@ export interface ChampionshipStandings {
 }
 
 /**
- * Championship after the 2026 Singapore Grand Prix (round 17).
- * Checked against Jolpica current standings, formula1.com/en/results/2026/drivers
- * and formula1.com/en/results/2026/team, and the FIA Singapore championship
- * points document published 11 October 2026. Driver points sum to the same
- * 1933 as the constructors' table.
+ * Final 2026 FIA Formula One World Championship standings after the Abu Dhabi
+ * Grand Prix (round 23, 6 December 2026). Verified against Jolpica
+ * (api.jolpi.ca/ergast/f1/2026) and formula1.com. Driver points sum to the
+ * exact same 2539 total as the constructors' table.
  */
 export const fallbackStandings: ChampionshipStandings = {
   season: 2026,
-  round: 17,
-  asOf: "tras GP Singapur",
+  round: 23,
+  asOf: "tras GP Abu Dabi · Final",
   source: "fallback",
   drivers: [
-    { position: 1, driver: "Andrea Kimi Antonelli", team: "Mercedes", points: 340 },
-    { position: 2, driver: "George Russell", team: "Mercedes", points: 238 },
-    { position: 3, driver: "Lewis Hamilton", team: "Ferrari", points: 229 },
-    { position: 4, driver: "Max Verstappen", team: "Red Bull", points: 221 },
-    { position: 5, driver: "Charles Leclerc", team: "Ferrari", points: 215 },
-    { position: 6, driver: "Lando Norris", team: "McLaren", points: 201 },
-    { position: 7, driver: "Oscar Piastri", team: "McLaren", points: 138 },
-    { position: 8, driver: "Isack Hadjar", team: "Red Bull", points: 97 },
-    { position: 9, driver: "Liam Lawson", team: "Racing Bulls", points: 75 },
-    { position: 10, driver: "Pierre Gasly", team: "Alpine", points: 41 },
+    { position: 1, driver: "Andrea Kimi Antonelli", team: "Mercedes", points: 442 },
+    { position: 2, driver: "Max Verstappen", team: "Red Bull", points: 341 },
+    { position: 3, driver: "George Russell", team: "Mercedes", points: 294 },
+    { position: 4, driver: "Lando Norris", team: "McLaren", points: 284 },
+    { position: 5, driver: "Lewis Hamilton", team: "Ferrari", points: 283 },
+    { position: 6, driver: "Charles Leclerc", team: "Ferrari", points: 262 },
+    { position: 7, driver: "Oscar Piastri", team: "McLaren", points: 200 },
+    { position: 8, driver: "Isack Hadjar", team: "Red Bull", points: 130 },
+    { position: 9, driver: "Liam Lawson", team: "Racing Bulls", points: 91 },
+    { position: 10, driver: "Pierre Gasly", team: "Alpine", points: 54 },
     { position: 11, driver: "Arvid Lindblad", team: "Racing Bulls", points: 38 },
-    { position: 12, driver: "Franco Colapinto", team: "Alpine", points: 27 },
-    { position: 13, driver: "Oliver Bearman", team: "Haas", points: 23 },
-    { position: 14, driver: "Nico Hülkenberg", team: "Audi", points: 13 },
-    { position: 15, driver: "Gabriel Bortoleto", team: "Audi", points: 10 },
-    { position: 16, driver: "Esteban Ocon", team: "Haas", points: 7 },
-    { position: 17, driver: "Fernando Alonso", team: "Aston Martin", points: 7 },
-    { position: 18, driver: "Carlos Sainz", team: "Williams", points: 7 },
+    { position: 12, driver: "Franco Colapinto", team: "Alpine", points: 35 },
+    { position: 13, driver: "Oliver Bearman", team: "Haas", points: 24 },
+    { position: 14, driver: "Gabriel Bortoleto", team: "Audi", points: 15 },
+    { position: 15, driver: "Nico Hülkenberg", team: "Audi", points: 14 },
+    { position: 16, driver: "Carlos Sainz", team: "Williams", points: 11 },
+    { position: 17, driver: "Esteban Ocon", team: "Haas", points: 7 },
+    { position: 18, driver: "Fernando Alonso", team: "Aston Martin", points: 7 },
     { position: 19, driver: "Alexander Albon", team: "Williams", points: 5 },
     { position: 20, driver: "Yuki Tsunoda", team: "Racing Bulls", points: 1 },
-    { position: 21, driver: "Lance Stroll", team: "Aston Martin", points: 0 },
-    { position: 22, driver: "Valtteri Bottas", team: "Cadillac", points: 0 },
-    { position: 23, driver: "Sergio Pérez", team: "Cadillac", points: 0 },
+    { position: 21, driver: "Ryo Hirakawa", team: "Haas", points: 1 },
+    { position: 22, driver: "Lance Stroll", team: "Aston Martin", points: 0 },
+    { position: 23, driver: "Valtteri Bottas", team: "Cadillac", points: 0 },
+    { position: 24, driver: "Sergio Pérez", team: "Cadillac", points: 0 },
+    { position: 25, driver: "Rafael Camara", team: "Haas", points: 0 },
   ],
   constructors: [
-    { position: 1, team: "Mercedes", points: 578 },
-    { position: 2, team: "Ferrari", points: 444 },
-    { position: 3, team: "McLaren", points: 339 },
-    { position: 4, team: "Red Bull", points: 332 },
-    { position: 5, team: "Racing Bulls", points: 100 },
-    { position: 6, team: "Alpine", points: 68 },
-    { position: 7, team: "Haas", points: 30 },
-    { position: 8, team: "Audi", points: 23 },
-    { position: 9, team: "Williams", points: 12 },
+    { position: 1, team: "Mercedes", points: 736 },
+    { position: 2, team: "Ferrari", points: 545 },
+    { position: 3, team: "Red Bull", points: 485 },
+    { position: 4, team: "McLaren", points: 484 },
+    { position: 5, team: "Racing Bulls", points: 116 },
+    { position: 6, team: "Alpine", points: 89 },
+    { position: 7, team: "Haas", points: 32 },
+    { position: 8, team: "Audi", points: 29 },
+    { position: 9, team: "Williams", points: 16 },
     { position: 10, team: "Aston Martin", points: 7 },
     { position: 11, team: "Cadillac", points: 0 },
   ],
@@ -187,6 +188,10 @@ export function parseJolpicaStandings(
 
 async function fetchStandingsJson(url: string): Promise<unknown> {
   const response = await fetch(url, {
+    headers: {
+      "User-Agent": "BoostF1/1.0 (+https://boostf1.com)",
+      Accept: "application/json",
+    },
     next: { revalidate: STANDINGS_REVALIDATE_SECONDS },
     signal: AbortSignal.timeout(10_000),
   });

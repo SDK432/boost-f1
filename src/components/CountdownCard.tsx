@@ -56,6 +56,8 @@ export default function CountdownCard({ initialRace }: { initialRace: NextRace }
         { label: "Seg", value: "—" },
       ];
 
+  const raceYear = new Date(race.date).getUTCFullYear();
+
   return (
     <section className="rounded-xl border border-[#E10600]/40 bg-gradient-to-br from-zinc-950 via-black to-red-950/40 p-5 md:p-6 overflow-hidden relative">
       <div className="absolute top-0 right-0 w-32 h-32 bg-[#E10600]/10 blur-3xl rounded-full" />
@@ -63,7 +65,7 @@ export default function CountdownCard({ initialRace }: { initialRace: NextRace }
         <div className="mb-1 flex items-center gap-2">
           <span className="h-2 w-2 rounded-full bg-[#E10600] animate-pulse" />
           <span className="text-[10px] uppercase tracking-[0.25em] text-[#E10600] font-bold">
-            Próxima carrera · Ronda {race.round}
+            Próxima carrera · Ronda {race.round} · {raceYear}
           </span>
         </div>
         <h2 className="text-xl md:text-2xl font-black text-white mb-1">
