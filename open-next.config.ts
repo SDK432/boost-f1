@@ -8,6 +8,12 @@ import staticAssetsIncrementalCache from "@opennextjs/cloudflare/overrides/incre
  */
 const config = defineCloudflareConfig({
   incrementalCache: staticAssetsIncrementalCache,
+  queue: {
+    name: "noop",
+    async send() {
+      // Static assets cache is read-only; deploys refresh prerendered pages.
+    },
+  },
   enableCacheInterception: true,
 });
 
