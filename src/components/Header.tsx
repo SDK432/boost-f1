@@ -36,6 +36,18 @@ export default function Header() {
             </Link>
           ))}
           <Link
+            href="/clasificacion"
+            className="px-3 py-2 text-sm text-zinc-300 hover:text-white transition-colors"
+          >
+            Clasificación
+          </Link>
+          <Link
+            href="/calendario"
+            className="px-3 py-2 text-sm text-zinc-300 hover:text-white transition-colors"
+          >
+            Calendario
+          </Link>
+          <Link
             href="/quienes-somos"
             className="px-3 py-2 text-sm text-zinc-300 hover:text-white transition-colors"
           >
@@ -93,6 +105,20 @@ export default function Header() {
               {categoryLabels[cat]}
             </Link>
           ))}
+          <Link
+            href="/clasificacion"
+            className="px-3 py-3 text-sm text-zinc-200 hover:bg-white/5 rounded"
+            onClick={() => setOpen(false)}
+          >
+            Clasificación
+          </Link>
+          <Link
+            href="/calendario"
+            className="px-3 py-3 text-sm text-zinc-200 hover:bg-white/5 rounded"
+            onClick={() => setOpen(false)}
+          >
+            Calendario
+          </Link>
           <Link
             href="/quienes-somos"
             className="px-3 py-3 text-sm text-zinc-200 hover:bg-white/5 rounded"

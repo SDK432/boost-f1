@@ -35,6 +35,22 @@ export default function Footer() {
               ))}
               <li>
                 <Link
+                  href="/clasificacion"
+                  className="text-sm text-zinc-300 hover:text-[#E10600] transition-colors"
+                >
+                  Clasificación
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/calendario"
+                  className="text-sm text-zinc-300 hover:text-[#E10600] transition-colors"
+                >
+                  Calendario
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/quienes-somos"
                   className="text-sm text-zinc-300 hover:text-[#E10600] transition-colors"
                 >
@@ -69,6 +85,18 @@ export default function Footer() {
             © {new Date().getFullYear()} Boost F1
           </p>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <Link
+              href="/politica-editorial"
+              className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"
+            >
+              Política editorial
+            </Link>
+            <Link
+              href="/terminos"
+              className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"
+            >
+              Términos de uso
+            </Link>
             <Link
               href="/privacidad"
               className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"

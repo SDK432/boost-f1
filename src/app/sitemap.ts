@@ -1,11 +1,24 @@
 import type { MetadataRoute } from "next";
 import { allCategories, getAllArticles } from "@/lib/articles";
+import { publicSiteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const base = (process.env.NEXT_PUBLIC_SITE_URL || publicSiteUrl).replace(/\/$/, "");
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: base, lastModified: new Date(), changeFrequency: "daily", priority: 1 },
+    {
+      url: `${base}/clasificacion`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${base}/calendario`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
     {
       url: `${base}/categorias`,
       lastModified: new Date(),
@@ -19,6 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
+      url: `${base}/politica-editorial`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+    {
       url: `${base}/contacto`,
       lastModified: new Date(),
       changeFrequency: "monthly",
@@ -26,6 +45,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/privacidad`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: `${base}/terminos`,
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.3,

@@ -181,9 +181,67 @@ export default async function ArticlePage({ params }: PageProps) {
           />
 
           <ArticleBody article={article} />
+
+          <section
+            aria-label="Acerca del autor"
+            className="mt-10 rounded-xl border border-white/10 bg-zinc-950 p-5"
+          >
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#E10600]">
+                  Autoría y verificación
+                </p>
+                <p className="mt-1 text-base font-bold text-white">
+                  {article.author}
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 text-xs">
+                <Link
+                  href="/quienes-somos"
+                  className="text-zinc-300 hover:text-[#E10600] transition-colors"
+                >
+                  Equipo editorial
+                </Link>
+                <span className="text-zinc-700">·</span>
+                <Link
+                  href="/politica-editorial"
+                  className="text-zinc-300 hover:text-[#E10600] transition-colors"
+                >
+                  Política editorial
+                </Link>
+              </div>
+            </div>
+            <p className="mt-2 text-sm text-zinc-400 leading-relaxed">
+              {article.author === "Rick Aules"
+                ? "Director editorial de Boost F1. Especializado en análisis técnico, estrategia de carrera y reglamento deportivo de la FIA."
+                : "Mesa de redacción de Boost F1. Cobertura diaria contrastada con documentos oficiales de la FIA y prensa especializada del paddock."}
+            </p>
+          </section>
         </article>
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+          <div className="rounded-xl border border-white/10 bg-zinc-950 p-4">
+            <h2 className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">
+              Centro de datos F1
+            </h2>
+            <div className="flex flex-col gap-2 text-sm">
+              <Link
+                href="/clasificacion"
+                className="flex items-center justify-between rounded border border-white/10 px-3 py-2 text-zinc-200 hover:border-[#E10600] hover:text-white transition"
+              >
+                <span>Clasificación Pilotos y Equipos</span>
+                <span className="text-[#E10600]">→</span>
+              </Link>
+              <Link
+                href="/calendario"
+                className="flex items-center justify-between rounded border border-white/10 px-3 py-2 text-zinc-200 hover:border-[#E10600] hover:text-white transition"
+              >
+                <span>Calendario y Horarios F1</span>
+                <span className="text-[#E10600]">→</span>
+              </Link>
+            </div>
+          </div>
+
           {sidebarRelated.length > 0 && (
             <div>
               <h2 className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">
