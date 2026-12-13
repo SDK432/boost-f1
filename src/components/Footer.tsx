@@ -51,6 +51,22 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/equipos"
+                  className="text-sm text-zinc-300 hover:text-[#E10600] transition-colors"
+                >
+                  Escuderías
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/glosario"
+                  className="text-sm text-zinc-300 hover:text-[#E10600] transition-colors"
+                >
+                  Glosario F1
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/quienes-somos"
                   className="text-sm text-zinc-300 hover:text-[#E10600] transition-colors"
                 >

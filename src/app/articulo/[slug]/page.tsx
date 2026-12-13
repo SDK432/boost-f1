@@ -239,6 +239,20 @@ export default async function ArticlePage({ params }: PageProps) {
                 <span>Calendario y Horarios F1</span>
                 <span className="text-[#E10600]">→</span>
               </Link>
+              <Link
+                href="/equipos"
+                className="flex items-center justify-between rounded border border-white/10 px-3 py-2 text-zinc-200 hover:border-[#E10600] hover:text-white transition"
+              >
+                <span>Escuderías y Pilotos</span>
+                <span className="text-[#E10600]">→</span>
+              </Link>
+              <Link
+                href="/glosario"
+                className="flex items-center justify-between rounded border border-white/10 px-3 py-2 text-zinc-200 hover:border-[#E10600] hover:text-white transition"
+              >
+                <span>Glosario Técnico F1</span>
+                <span className="text-[#E10600]">→</span>
+              </Link>
             </div>
           </div>
 
