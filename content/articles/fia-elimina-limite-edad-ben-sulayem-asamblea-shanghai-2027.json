@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-14",
   "readingMinutes": 4,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-slate-900 via-zinc-900 to-black",
   "coverPattern": "grid",
   "coverImage": "/articles/fia-elimina-limite-edad-ben-sulayem-asamblea-shanghai-2027/cover.webp",
