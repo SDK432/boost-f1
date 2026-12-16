@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-15",
   "readingMinutes": 4,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-blue-950 via-slate-900 to-red-950",
   "coverPattern": "telemetry",
   "coverImage": "/articles/verstappen-prueba-mercedes-amg-dtm-portimao-2026/cover.webp",
