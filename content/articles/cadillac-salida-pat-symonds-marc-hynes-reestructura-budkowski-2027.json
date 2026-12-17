@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-16",
   "readingMinutes": 4,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-amber-950 via-zinc-900 to-black",
   "coverPattern": "telemetry",
   "coverImage": "/articles/cadillac-salida-pat-symonds-marc-hynes-reestructura-budkowski-2027/cover.webp",
