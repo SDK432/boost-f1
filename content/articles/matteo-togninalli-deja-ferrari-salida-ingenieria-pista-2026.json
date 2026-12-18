@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-18",
   "readingMinutes": 4,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-red-950 via-zinc-900 to-black",
   "coverPattern": "telemetry",
   "coverImage": "/articles/matteo-togninalli-deja-ferrari-salida-ingenieria-pista-2026/cover.webp",
