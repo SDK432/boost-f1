@@ -6,7 +6,7 @@
   "author": "Redacción Boost F1",
   "date": "2026-12-17",
   "readingMinutes": 4,
-  "featured": true,
+  "featured": false,
   "coverGradient": "from-teal-950 via-neutral-900 to-black",
   "coverPattern": "telemetry",
   "coverImage": "/articles/toto-wolff-mercedes-2026-nuestro-ano-aviso-2027/cover.webp",
